@@ -1,0 +1,9 @@
+@ARTICLE{zhou2026fifty,
+  author={Zhou, Jie and Liu, Yongxiang and Liu, Li and Li, Weijie and Yang, Taoli and Peng, Bowen and Song, Yafei and Kuang, Gangyao and Li, Xiang},
+  journal={IEEE Geoscience and Remote Sensing Magazine}, 
+  title={Fifty Years of Synthetic Aperture Radar Automatic Target Recognition: The Road Forward}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={2-34},
+  doi={10.1109/MGRS.2026.3721430}}

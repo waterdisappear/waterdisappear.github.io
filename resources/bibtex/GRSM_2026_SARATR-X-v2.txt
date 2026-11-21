@@ -1,0 +1,10 @@
+@ARTICLE{11745867,
+  author={Li, Weijie and Song, Yafei and Liu, Yongxiang and Peng, Bowen and Zhou, Jie and Xia, Jingyuan and Yang, Wei and Liu, Tianpeng and Liu, Zhen and Liu, Li},
+  journal={IEEE Geoscience and Remote Sensing Magazine}, 
+  title={SARATR-X-v2: Scale-aware structural pretraining for synthetic aperture radar foundation models}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={2-20},
+  keywords={Modeling;Pixel;Specific absorption rate;Synthetic aperture radar;Speckle;Signal detection;Foundation models;Stability;Design methodology;Marine vehicles},
+  doi={10.1109/MGRS.2026.3738381}}

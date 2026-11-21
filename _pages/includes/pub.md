@@ -1,34 +1,17 @@
 # 📚 Selected Publications
-\* Corresponding author † Equal contribution
-
-## Preprint
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/pub/Preprint_2026_SARATR-X-v2.png' alt="sym" width="350"  >
-</div></div>
-<div class='paper-box-text' markdown="1">
-
-
-
-[SARATR-X-v2: Scale-Aware Structural Pre-Training for SAR Foundation Models **(Preprint)**](https://arxiv.org/abs/2607.23238)
-
-**Weijie Li**†, Yafei Song†, Yongxiang Liu\*, Bowen Peng, Jie Zhou, Jingyuan Xia, Wei Yang, Tianpeng Liu, Zhen Liu, Li Liu\*
-
-[[**Paper**]](https://arxiv.org/abs/2607.23238) [[**BibTex**]](./resources/bibtex/Preprint_2026_SARATR-X-v2.txt) [[**知乎**]](https://zhuanlan.zhihu.com/p/2070277357513004786) [[**Code**]](https://github.com/waterdisappear/SARATR-X-v2) [![](https://img.shields.io/github/stars/waterdisappear/SARATR-X-v2?style=social)](https://github.com/waterdisappear/SARATR-X-v2)
-
-SARATR-X-v2 designs a **scale-aware structural** reconstruction target that jointly satisfies **physics-grounded stability** to multiplicative **speckle** and **semantic scale compatibility**, achieving state-of-the-art transfer on **twelve SAR benchmarks**.
-
-</div>
-</div>
+\* Corresponding author † Equal contribution
 
 ## Journal
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2026</div><img src='images/pub/Preprint_2025_ATRNet-STAR.png' alt="sym" width="350"  >
+### Dataset
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2026</div><img src='images/pub/TPAMI_2026_ATRNet-STAR.png' alt="sym" width="350"  >
 </div></div>
 <div class='paper-box-text' markdown="1">
 
 
 
-[ATRNet-STAR: A Large Dataset and Benchmark Towards Remote Sensing Object Recognition in the Wild **(Preprint)**](https://arxiv.org/abs/2501.13354)
+[ATRNet-STAR: A Large Dataset and Benchmark Towards Remote Sensing Object Recognition in the Wild](https://arxiv.org/abs/2501.13354)
 
 Yongxiang Liu\*, **Weijie Li**, Li Liu\*, Jie Zhou, Bowen Peng, Yafei Song, Xuying Xiong, Wei Yang, Tianpeng Liu, Zhen Liu, Xiang Li\*
 
@@ -39,13 +22,49 @@ ATRNet-STAR dataset contains **40 distinct target types**, collected with the ai
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024 Spotlight</div><img src='images/pub/SARDet100K.png' alt="sym" width="350"  >
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+
+
+[SARDet-100K: Towards Open-Source Benchmark and ToolKit for Large-Scale SAR Object Detection](https://arxiv.org/abs/2403.06534)
+
+Yuxuan Li, Xiang Li\*, **Weijie Li**, Qibin Hou, Li Liu, Ming-Ming Cheng, Jian Yang\*
+
+[[**Paper**]](https://arxiv.org/pdf/2403.06534) [[**BibTex**]](./resources/bibtex/NeurIPS_2024_Sardet.txt) [[**知乎**]](https://zhuanlan.zhihu.com/p/686785188) [[**Code**]](https://github.com/zcablii/SARDet_100K)[![](https://img.shields.io/github/stars/zcablii/SARDet_100K?style=social)](https://github.com/zcablii/SARDet_100K)
+
+SARDet-100K is the **first COCO-level large-scale multi-class** SAR detection dataset, standardizing 10 existing SAR datasets into **116K images** and **245K instances** across six categories, and is released with an **open-source benchmark and toolkit**.
+
+</div>
+</div>
+
+### Foundation Model
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE GRSM 2026</div><img src='images/pub/GRSM_2026_SARATR-X-v2.png' alt="sym" width="350"  >
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+
+
+[SARATR-X-v2: Scale-Aware Structural Pre-Training for SAR Foundation Models](https://ieeexplore.ieee.org/document/11745867)
+
+**Weijie Li**†, Yafei Song†, Yongxiang Liu\*, Bowen Peng, Jie Zhou, Jingyuan Xia, Wei Yang, Tianpeng Liu, Zhen Liu, Li Liu\*
+
+[[**Paper**]](https://ieeexplore.ieee.org/document/11745867) [[**arXiv**]](https://arxiv.org/abs/2607.23238) [[**BibTex**]](./resources/bibtex/GRSM_2026_SARATR-X-v2.txt) [[**知乎**]](https://zhuanlan.zhihu.com/p/2070277357513004786) [[**Code**]](https://github.com/waterdisappear/SARATR-X-v2) [![](https://img.shields.io/github/stars/waterdisappear/SARATR-X-v2?style=social)](https://github.com/waterdisappear/SARATR-X-v2)
+
+SARATR-X-v2 designs a **scale-aware structural** reconstruction target that jointly satisfies **physics-grounded stability** to multiplicative **speckle** and **semantic scale compatibility**, achieving state-of-the-art transfer on **twelve SAR benchmarks**.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIP 2025</div><img src='images/pub/TIP_2025_SARATR-X.png' alt="sym" width="350"  >
 </div></div>
 <div class='paper-box-text' markdown="1">
 
 
 
-[SARATR-X: Toward Building a Foundation Model for SAR Target Recognition **(TIP)**](https://ieeexplore.ieee.org/document/10856784)
+[SARATR-X: Toward Building a Foundation Model for SAR Target Recognition](https://ieeexplore.ieee.org/document/10856784)
 
 **Weijie Li**, Wei Yang\*, Yunan Hou, Li Liu\*, Yongxiang Liu\*, and Xiang Li
 
@@ -61,7 +80,8 @@ SARATR-X is a **foundation model**, which learns generalizable representations v
 <div class='paper-box-text' markdown="1">
 
 
-[Predicting Gradient is Better: Exploring Self-Supervised Learning for SAR ATR with a Joint-Embedding Predictive Architecture **(ISPRS)**](https://www.sciencedirect.com/science/article/pii/S0924271624003514)
+
+[Predicting Gradient is Better: Exploring Self-Supervised Learning for SAR ATR with a Joint-Embedding Predictive Architecture](https://www.sciencedirect.com/science/article/pii/S0924271624003514)
 
 **Weijie Li**, Wei Yang, Tianpeng Liu, Yuenan Hou, Yuxuan Li, Zhen Liu, Yongxiang Liu\*, Li Liu
 
@@ -74,12 +94,12 @@ SAR-JEPA is a joint-embedding predictive architecture for SAR ATR that leverages
 
 # 📃 Other Publications
 
-[SARDet-100K: Towards Open-Source Benchmark and ToolKit for Large-Scale SAR Object Detection](https://arxiv.org/abs/2403.06534)
+[Fifty Years of Synthetic Aperture Radar Automatic Target Recognition: The Road Forward](https://ieeexplore.ieee.org/document/11676038)
 
-**NeurIPS Spotlight**, ***2024***  
-Yuxuan Li, Xiang Li\*, **Weijie Li**, Qibin Hou, Li Liu, Ming-Ming Cheng, Jian Yang\*   
+**IEEE GRSM**, ***2026***  
+Jie Zhou, Yongxiang Liu\*, Li Liu\*, **Weijie Li**, Taoli Yang, Bowen Peng, Yafei Song, Gangyao Kuang, Xiang Li\*
 
-[[**Paper**]](https://arxiv.org/pdf/2403.06534) [[**BibTex**]](./resources/bibtex/NeurIPS_2024_Sardet.txt) [[**知乎**]](https://zhuanlan.zhihu.com/p/686785188) [[**Code**]](https://github.com/zcablii/SARDet_100K)[![](https://img.shields.io/github/stars/zcablii/SARDet_100K?style=social)](https://github.com/zcablii/SARDet_100K)
+[[**Paper**]](https://ieeexplore.ieee.org/document/11676038) [[**arXiv**]](https://arxiv.org/abs/2509.22159) [[**BibTex**]](./resources/bibtex/GRSM_2026_Survey.txt)
 
 ---
 
