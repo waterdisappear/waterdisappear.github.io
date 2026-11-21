@@ -1,9 +1,7 @@
 # 📚 Selected Publications
 \* Corresponding author † Equal contribution
 
-## Journal
-
-### Dataset
+## Dataset
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2026</div><img src='images/pub/TPAMI_2026_ATRNet-STAR.png' alt="sym" width="350"  >
 </div></div>
@@ -39,7 +37,7 @@ SARDet-100K is the **first COCO-level large-scale multi-class** SAR detection da
 </div>
 </div>
 
-### Foundation Model
+## Foundation Model
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE GRSM 2026</div><img src='images/pub/GRSM_2026_SARATR-X-v2.png' alt="sym" width="350"  >
 </div></div>
@@ -99,7 +97,7 @@ SAR-JEPA is a joint-embedding predictive architecture for SAR ATR that leverages
 **IEEE GRSM**, ***2026***  
 Jie Zhou, Yongxiang Liu\*, Li Liu\*, **Weijie Li**, Taoli Yang, Bowen Peng, Yafei Song, Gangyao Kuang, Xiang Li\*
 
-[[**Paper**]](https://ieeexplore.ieee.org/document/11676038) [[**arXiv**]](https://arxiv.org/abs/2509.22159) [[**BibTex**]](./resources/bibtex/GRSM_2026_Survey.txt)
+[[**Paper**]](https://ieeexplore.ieee.org/document/11676038) [[**BibTex**]](./resources/bibtex/GRSM_2026_Survey.txt) [[**Code**]](https://github.com/JoyeZLearning/SAR-ATR-From-Beginning-to-Present) [![](https://img.shields.io/github/stars/JoyeZLearning/SAR-ATR-From-Beginning-to-Present?style=social)](https://github.com/JoyeZLearning/SAR-ATR-From-Beginning-to-Present)
 
 ---
 
