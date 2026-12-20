@@ -3,7 +3,7 @@
 
 ## Dataset
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI 2026</div><img src='images/pub/TPAMI_2026_ATRNet-STAR.png' alt="sym" width="350"  >
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TPAMI 2026</div><img src='images/pub/TPAMI_2026_ATRNet-STAR.png' alt="sym" width="350"  >
 </div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -56,7 +56,7 @@ SARATR-X-v2 designs a **scale-aware structural** reconstruction target that join
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TIP 2025</div><img src='images/pub/TIP_2025_SARATR-X.png' alt="sym" width="350"  >
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TIP 2025</div><img src='images/pub/TIP_2025_SARATR-X.png' alt="sym" width="350"  >
 </div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -64,16 +64,16 @@ SARATR-X-v2 designs a **scale-aware structural** reconstruction target that join
 
 [SARATR-X: Toward Building a Foundation Model for SAR Target Recognition](https://ieeexplore.ieee.org/document/10856784)
 
-**Weijie Li**, Wei Yang\*, Yunan Hou, Li Liu\*, Yongxiang Liu\*, and Xiang Li
+**Weijie Li**, Wei Yang\*, Yuenan Hou, Li Liu\*, Yongxiang Liu\*, and Xiang Li
 
 [[**Paper**]](https://ieeexplore.ieee.org/document/10856784) [[**BibTex**]](./resources/bibtex/TIP 2025 SARATR-X.txt) [[**知乎**]](https://zhuanlan.zhihu.com/p/20701889782) [[**Code**]](https://github.com/waterdisappear/SARATR-X) [![](https://img.shields.io/github/stars/waterdisappear/SARATR-X?style=social)](https://github.com/waterdisappear/SARATR-X)
 
-SARATR-X is a **foundation model**, which learns generalizable representations via **self-supervised learning** from large-scale unlabelled data and provides a corner stone for generic SAR target detection and classification.
+SARATR-X is a **foundation model**, which learns generalizable representations via **self-supervised learning** from large-scale unlabelled data and provides a cornerstone for generic SAR target detection and classification.
 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISPRS Journal 2024</div><img src='images/pub/ISPRS Journal_2024_SAR-JEPA.png' alt="sym" width="350"  >
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISPRS JPRS 2024</div><img src='images/pub/ISPRS Journal_2024_SAR-JEPA.png' alt="sym" width="350"  >
 </div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -103,7 +103,7 @@ Jie Zhou, Yongxiang Liu\*, Li Liu\*, **Weijie Li**, Taoli Yang, Bowen Peng, Yafe
 
 [Hierarchical Disentanglement-Alignment Network for Robust SAR Vehicle Recognition](https://ieeexplore.ieee.org/document/10283916)
 
-**J-STARS**, ***2023***  
+**IEEE J-STARS**, ***2023***  
 **Weijie Li,** Wei Yang\*, Wenpeng Zhang, Tianpeng Liu\*, Yongxiang Liu\*, and Li Liu   
 [[**Paper**]](https://ieeexplore.ieee.org/document/10283916) [[**BibTex**]](./resources/bibtex/JSTARS 2023 HDANet.txt) [[**知乎**]](https://zhuanlan.zhihu.com/p/787306380) [[**Code**]](https://github.com/waterdisappear/SAR-ATR-HDANet)  [![](https://img.shields.io/github/stars/waterdisappear/SAR-ATR-HDANet?style=social)](https://github.com/waterdisappear/SAR-ATR-HDANet)
 
@@ -111,7 +111,7 @@ Jie Zhou, Yongxiang Liu\*, Li Liu\*, **Weijie Li**, Taoli Yang, Bowen Peng, Yafe
 
 [Discovering and Explaining the Noncausality of Deep Learning in SAR ATR](https://ieeexplore.ieee.org/document/10100951)
 
-**GRSL**, ***2023***  
+**IEEE GRSL**, ***2023***  
 **Weijie Li**, Wei Yang\*, Wenpeng Zhang, Tianpeng Liu, Yongxiang Liu, Li Liu   
 [[**Paper**]](https://arxiv.org/abs/2304.00668) [[**BibTex**]](./resources/bibtex/GRSL_2023_DataBias.txt) [[**知乎**]](https://zhuanlan.zhihu.com/p/630435432)  [[**Code**]](https://github.com/waterdisappear/Data-Bias-in-MSTAR)  [![](https://img.shields.io/github/stars/waterdisappear/Data-Bias-in-MSTAR?style=social)](https://github.com/waterdisappear/Data-Bias-in-MSTAR)
 

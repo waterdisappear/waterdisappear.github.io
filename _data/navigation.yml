@@ -5,8 +5,8 @@ main:
 
   # - title: "News"
   #   url: "/#-news"
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Education"
+    url: "/#-education"
     
   - title: "Selected Publications"
     url: "/#-selected-publications"
