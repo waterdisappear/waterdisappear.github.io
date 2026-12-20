@@ -1,5 +1,5 @@
 # 📚 Selected Publications
-\* Corresponding author † Equal contribution
+\* Corresponding author&emsp;† Equal contribution
 
 ## Dataset
 
